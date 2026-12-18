@@ -1,0 +1,12 @@
+apply plugin: 'com.android.application'
+android {
+  namespace 'com.rahul.rgn'
+  compileSdk 34
+  defaultConfig {
+    applicationId 'com.rahul.rgn'
+    minSdk 24
+    targetSdk 34
+    versionCode 1
+    versionName '1.0'
+  }
+}
